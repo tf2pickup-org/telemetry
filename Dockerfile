@@ -1,4 +1,4 @@
-FROM node:24.23.0-slim AS base
+FROM node:26.15.1-slim AS base
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 RUN corepack enable && corepack prepare pnpm@10.33.4 --activate
